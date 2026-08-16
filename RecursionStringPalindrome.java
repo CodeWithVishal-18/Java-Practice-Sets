@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class RecursionStringPalindrome {
-
     public static boolean checkPalindrome(String s){
         if(s.length()<=1){
             return true;
